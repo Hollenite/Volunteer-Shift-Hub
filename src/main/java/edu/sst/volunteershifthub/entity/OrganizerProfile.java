@@ -3,6 +3,7 @@ package edu.sst.volunteershifthub.entity;
 import jakarta.persistence.*;
 
 import java.util.HashSet;
+import java.util.Set;
 
 @Entity
 public class OrganizerProfile {
@@ -21,17 +22,17 @@ public class OrganizerProfile {
     private Integer id;
 
     @ElementCollection
-    private HashSet<String> causes = new HashSet<>();
+    private Set<String> causes = new HashSet<>();
 
     public OrganizerProfile() {
 
     }
 
-    public HashSet<String> getCauses() {
+    public Set<String> getCauses() {
         return causes;
     }
 
-    public void setCauses(HashSet<String> causes) {
+    public void setCauses(Set<String> causes) {
         this.causes = causes;
     }
 
